@@ -1,0 +1,11 @@
+[Unit]
+Description=IMX471 webcam: IPU7 stack + sensor bind + exposure defaults
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/imx471-sensor-defaults.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
